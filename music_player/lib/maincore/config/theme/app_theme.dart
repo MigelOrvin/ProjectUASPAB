@@ -4,14 +4,14 @@ import 'package:music_player/maincore/config/theme/app_colors.dart';
 class AppTheme {
   
   static final LightTheme = ThemeData(
-    primaryColor: AppColors.primary,
+    primaryColor: const Color.fromARGB(246, 56, 182, 255),
     brightness: Brightness.light,
     fontFamily: 'Satoshi',
     scaffoldBackgroundColor: AppColors.lightBackground,
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        backgroundColor: AppColors.primary,
-        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        backgroundColor: const Color.fromARGB(255, 56, 182, 255),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(30),
         )
@@ -22,14 +22,14 @@ class AppTheme {
 
 
   static final DarkTheme = ThemeData(
-    primaryColor: AppColors.primary,
+    primaryColor: const Color.fromARGB(255, 56, 182, 255),
     brightness: Brightness.dark,
     scaffoldBackgroundColor: AppColors.darkBackground,
     fontFamily: 'Satoshi',
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        backgroundColor: AppColors.primary,
-        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
+        backgroundColor: const Color.fromARGB(255, 56, 182, 255),
+        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(30),
         )

@@ -22,6 +22,8 @@ flutter:
   
   assets:
   - assets/vector/
+  - assets/fonts/
+  - assets/images/
 
   fonts:
   -   family: Satoshi

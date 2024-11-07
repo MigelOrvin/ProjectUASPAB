@@ -22,7 +22,7 @@ class _SplashscreenState extends State<Splashscreen> {
     return Scaffold(
       body: Center(
         child: SvgPicture.asset(
-          VectorLink.logoSplash   
+          VectorLink. logoSplash   
         ),
 
         
