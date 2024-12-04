@@ -17,7 +17,8 @@ class GetstartedScreen extends StatelessWidget {
             padding: const EdgeInsets.symmetric(vertical: 40, horizontal: 40),
             decoration: const BoxDecoration(
                 image: DecorationImage(
-                    fit: BoxFit.cover , image: AssetImage(ImageLink.bgforstart))),
+                    fit: BoxFit.cover,
+                    image: AssetImage(ImageLink.bgforstart))),
           ),
           Container(
             color: Colors.black.withOpacity(0),
@@ -25,39 +26,52 @@ class GetstartedScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.all(40),
             child: Column(
-                children: [
-                  Align(
-                    alignment: Alignment.topCenter,
+              children: [
+                Align(
+                  alignment: Alignment.topCenter,
+                  child: Container(
+                    height: 300,
+                    width: 500,
                     child: SvgPicture.asset(
-                      VectorLink.logoSplash
+                      VectorLink.logoSplash,
+                      width: double.infinity,
+                      fit: BoxFit.cover,
                     ),
                   ),
-                  const Spacer(),
-                  const Text(
-                    "Enjoy Listening To Music",
-                    style: TextStyle(
+                ),
+                const Spacer(),
+                const Text(
+                  "Enjoy Listening To Music",
+                  style: TextStyle(
                       fontWeight: FontWeight.bold,
                       color: Colors.white,
-                      fontSize: 21
-                    ),
-                    textAlign: TextAlign.center,
-                  ),
-                  const Text(
-                    "With SiMi",
-                    style: TextStyle(
+                      fontSize: 21),
+                  textAlign: TextAlign.center,
+                ),
+                const Text(
+                  "With SiMi",
+                  style: TextStyle(
                       fontWeight: FontWeight.bold,
                       color: Colors.white,
-                      fontSize: 21
-                    ),
-                    textAlign: TextAlign.center,
-                  ),
-                  const SizedBox(height: 175 ,),
-                  
-                  BasicButton(onPressed: (){
-                    Navigator.push(context, MaterialPageRoute(builder: (BuildContext context) => const ChooseMode()));
-                  }, title: "Get Started"),
-                ],
-              ),
+                      fontSize: 21),
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(
+                  height: 150,
+                ),
+                Flexible(
+                  child: BasicButton(
+                      onPressed: () {
+                        Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                                builder: (BuildContext context) =>
+                                    const ChooseMode()));
+                      },
+                      title: "Get Started"),
+                ),
+              ],
+            ),
           ),
         ],
       ),
