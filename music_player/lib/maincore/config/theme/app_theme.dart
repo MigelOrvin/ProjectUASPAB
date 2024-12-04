@@ -8,10 +8,34 @@ class AppTheme {
     brightness: Brightness.light,
     fontFamily: 'Satoshi',
     scaffoldBackgroundColor: AppColors.lightBackground,
+    inputDecorationTheme: InputDecorationTheme(   
+        filled: true,
+        fillColor: Colors.transparent,
+        hintStyle: const TextStyle(
+          color: Color(0xff383838),
+          fontWeight: FontWeight.w500,
+        ),
+        contentPadding: const EdgeInsets.all(30),
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(
+            color: Colors.white,
+            width: 0.4
+          )
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(
+            color: Colors.black,
+            width: 0.4
+          )
+        )
+      ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
+        elevation: 0,
         backgroundColor: const Color.fromARGB(255, 56, 182, 255),
-        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
+        textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold, color: Color.fromARGB(255, 255, 255, 255)),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(30),
         )
@@ -26,10 +50,35 @@ class AppTheme {
     brightness: Brightness.dark,
     scaffoldBackgroundColor: AppColors.darkBackground,
     fontFamily: 'Satoshi',
+    inputDecorationTheme: InputDecorationTheme(   
+        filled: true,
+        fillColor: Colors.transparent,
+        hintStyle: const TextStyle(
+          color: Color(0xffA7A7A7),
+          fontWeight: FontWeight.w500,
+        ),
+        contentPadding: const EdgeInsets.all(30),
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(
+            color: Colors.white,
+            width: 0.4
+          )
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(30),
+          borderSide: const BorderSide(
+            color: Colors.white,
+            width: 0.4
+          )
+        )
+      ),
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
+        
+        elevation: 0,
         backgroundColor: const Color.fromARGB(255, 56, 182, 255),
-        textStyle: const TextStyle(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white),
+        textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold , color: Colors.white),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(30),
         )
